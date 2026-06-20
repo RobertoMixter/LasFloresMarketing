@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Gracias por descargar tu guía. Revisa tu correo para acceder a la Guía Avanzada de Extracción de Café.">
+    <title>Guía Descargada - Café Las Flores</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap"
+        rel="stylesheet">
+
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script', 'https://connect.facebook.net/es_ES/fbevents.js');
+        fbq('init', 'YOUR_PIXEL_ID');
+
+        fbq('track', 'Lead', {
+            content_name: 'Coffee Guide Download',
+            value: 0.00,
+            currency: 'USD'
+        });
+
+        fbq('trackCustom', 'GuideDownload', {
+            guide_name: 'Extracting Perfect Coffee at Home',
+            download_type: 'pdf'
+        });
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=Lead&noscript=1" />
+    </noscript>
+
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start': new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-XXXXXXX');</script>
+
+    <style>
+        :root {
+            --primary-dark: #1E3B10;
+            --primary-light: #2D5016;
+            --cream-bg: #F9F7F1;
+            --cream-dark: #E8E4D8;
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+            --text-dark: #1A1A1A;
+            --text-light: #5A5A5A;
+            --accent-gold: #C19A6B;
+            --shadow-deep: 0 20px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--cream-bg);
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+            color: var(--text-dark);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            text-align: center;
+            background: white;
+            padding: 60px 50px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-deep);
+            animation: slideIn 0.6s ease-out;
+        }
+
+        .success-icon {
+            font-size: 70px;
+            margin-bottom: 25px;
+            animation: bounce 0.6s ease-out;
+        }
+
+        h1 {
+            font-family: var(--font-heading);
+            font-size: 2.8rem;
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        .email-display {
+            background: var(--cream-bg);
+            padding: 20px;
+            border-left: 4px solid var(--accent-gold);
+            border-radius: 8px;
+            margin: 30px 0;
+            font-weight: 600;
+            color: var(--primary-dark);
+            font-size: 1.05rem;
+        }
+
+        .next-steps {
+            background: rgba(193, 154, 107, 0.05);
+            padding: 35px;
+            border-radius: 12px;
+            margin: 30px 0;
+            text-align: left;
+            border: 1px solid var(--cream-dark);
+        }
+
+        .next-steps h3 {
+            font-family: var(--font-heading);
+            color: var(--primary-dark);
+            margin-bottom: 20px;
+            font-size: 1.4rem;
+        }
+
+        .next-steps ol {
+            list-style-position: inside;
+            color: var(--text-dark);
+            line-height: 2.2;
+        }
+
+        .next-steps li {
+            margin-bottom: 10px;
+        }
+
+        .cta-section {
+            margin-top: 40px;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .primary-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-light) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 16px 35px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .primary-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(45, 80, 22, 0.2);
+            background: linear-gradient(135deg, var(--primary-dark) 0%, #15290b 100%);
+        }
+
+        .secondary-btn {
+            display: inline-block;
+            background: transparent;
+            color: var(--primary-dark);
+            padding: 16px 35px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 1px solid var(--primary-dark);
+            cursor: pointer;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .secondary-btn:hover {
+            background: var(--cream-bg);
+        }
+
+        .faq-section {
+            margin-top: 50px;
+            text-align: left;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--cream-dark);
+            padding-bottom: 20px;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+
+        .faq-question {
+            color: var(--primary-dark);
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: color 0.3s ease;
+            font-size: 1.1rem;
+        }
+
+        .faq-question:hover {
+            color: var(--accent-gold);
+        }
+
+        .faq-answer {
+            color: var(--text-light);
+            margin-top: 15px;
+            display: none;
+            line-height: 1.7;
+        }
+
+        .faq-answer.active {
+            display: block;
+            animation: slideDown 0.3s ease-out;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid var(--cream-dark);
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .badge-icon {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                max-height: 0;
+            }
+
+            to {
+                opacity: 1;
+                max-height: 500px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 25px;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            .cta-section {
+                flex-direction: column;
+            }
+
+            .primary-btn,
+            .secondary-btn {
+                width: 100%;
+                text-align: center;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+
+    <div class="container">
+        <div class="success-icon">✨</div>
+
+        <h1>¡Gracias por tu interés!</h1>
+
+        <p class="subtitle">
+            Tu descarga ha sido confirmada. En los próximos minutos recibirás un correo con acceso a la
+            <strong>Guía Avanzada de Métodos de Extracción de Café en Casa</strong>.
+        </p>
+
+        <div class="email-display" id="emailDisplay">
+            📧 Enviado a: <span id="userEmail">tu@correo.com</span>
+        </div>
+
+        <div class="next-steps">
+            <h3>🔍 ¿Qué hacer ahora?</h3>
+            <ol>
+                <li><strong>Revisa tu correo</strong> (incluyendo carpeta de Spam)</li>
+                <li><strong>Descarga el PDF</strong> desde el enlace que recibas</li>
+                <li><strong>Comienza a explorar</strong> las técnicas de extracción</li>
+                <li><strong>Comparte con otros</strong> amantes del café como tú</li>
+            </ol>
+        </div>
+
+        <div class="faq-section">
+            <h3
+                style="font-family: var(--font-heading); color: var(--primary-dark); margin-bottom: 25px; text-align: center; font-size: 1.8rem;">
+                Preguntas Frecuentes</h3>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>¿No veo mi correo?</span>
+                    <span>▼</span>
+                </div>
+                <div class="faq-answer">
+                    Revisa en tu carpeta de Spam o Promociones. Si aún no lo encuentras, contáctanos por WhatsApp usando
+                    el botón flotante en la página anterior o escribe directamente a nuestro correo.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>¿Cuál es el formato del archivo?</span>
+                    <span>▼</span>
+                </div>
+                <div class="faq-answer">
+                    La guía está en formato PDF, compatible con cualquier dispositivo (computadora, tablet o teléfono).
+                    Incluye tablas interactivas e imágenes de alta calidad.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>¿Mi información está segura?</span>
+                    <span>▼</span>
+                </div>
+                <div class="faq-answer">
+                    100%. Tu correo está protegido con cifrado SSL de nivel bancario. Nunca compartimos información con
+                    terceros y respetamos completamente tu privacidad.
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <button class="primary-btn" onclick="goBack()">Volver al Inicio</button>
+            <a href="https://wa.me/50512345678?text=Hola,%20acabo%20de%20descargar%20la%20guía%20y%20tengo%20preguntas"
+                class="secondary-btn" target="_blank" rel="noopener noreferrer">
+                Soporte WhatsApp
+            </a>
+        </div>
+
+        <div class="trust-badges">
+            <div class="badge">
+                <div class="badge-icon">🔒</div>
+                <div>100% Seguro</div>
+            </div>
+            <div class="badge">
+                <div class="badge-icon">✉️</div>
+                <div>Sin Spam</div>
+            </div>
+            <div class="badge">
+                <div class="badge-icon">☕</div>
+                <div>Contenido Premium</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const formData = sessionStorage.getItem('formData');
+            if (formData) {
+                try {
+                    const data = JSON.parse(formData);
+                    document.getElementById('userEmail').textContent = data.email || 'tu@correo.com';
+                    sessionStorage.removeItem('formData');
+                } catch (e) {
+                    console.error('Error parsing form data:', e);
+                }
+            }
+
+            if (typeof dataLayer !== 'undefined') {
+                dataLayer.push({
+                    event: 'thank_you_page_view',
+                    page_title: 'Thank You Page',
+                    conversion_type: 'guide_download'
+                });
+            }
+        });
+
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            answer.classList.toggle('active');
+            const arrow = element.querySelector('span:last-child');
+            if (answer.classList.contains('active')) {
+                arrow.textContent = '▲';
+            } else {
+                arrow.textContent = '▼';
+            }
+        }
+
+        function goBack() {
+            window.location.href = './index.html';
+        }
+    </script>
+</body>
+
+</html>
