@@ -1,4 +1,4 @@
-# Landing Page - Café Las Flores
+# Landing Page - Las Flores
 
 ## Guía Avanzada de Métodos de Extracción de Café
 
